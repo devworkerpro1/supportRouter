@@ -43,7 +43,7 @@ jobs:
               }
             }
 
-            const params = { ...context.repo, issue_number };
+            const params = { ...context.repo, issue_number: issue.number };
             await github.rest.issues.addLabels({ ...patrams, labels: add});
             await github.rest.issues.removeLabel({ ...patrams, name: 'needs-triage'});
 
