@@ -1,0 +1,36 @@
+name: Support request
+description: Report a problem
+title: '[Support]: '
+labels:
+  - needs-triage
+
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Billing
+        - Login
+        - Other
+    validations:
+      required: true
+      
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: true
+      
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+      
