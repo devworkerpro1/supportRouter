@@ -44,8 +44,8 @@ jobs:
             }
 
             const params = { ...context.repo, issue_number: issue.number };
-            await github.rest.issues.addLabels({ ...patrams, labels: add});
-            await github.rest.issues.removeLabel({ ...patrams, name: 'needs-triage'});
+            await github.rest.issues.addLabels({ ...params, labels: add});
+            await github.rest.issues.removeLabel({ ...params, name: 'needs-triage'});
 
             let msg = 'Routed to **' + area + '** with severity **' + severity + '**.';
             if (severity === 'High') msg += ' Marked priority:high.';
